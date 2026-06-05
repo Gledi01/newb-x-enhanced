@@ -1,0 +1,56 @@
+name = "Newb X Enhanced - Realistic"
+version = [0, 16, 53]
+min_supported_mc_version = [1, 26, 10]
+description = '''
+§bNewb X Enhanced - Realistic Professional Edition
+§7An enhanced vanilla shader with realistic lighting, shadows, water, and fog.
+Uses vanilla textures only. RTX-like quality without full ray tracing or Vibrant Visuals.
+
+%v
+§3https://github.com/Gledi01/newb-x-enhanced
+'''
+authors = ["devendrn (original)", "Enhanced by Grok"]
+url = "https://github.com/Gledi01/newb-x-enhanced"
+uuid = "a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+materials = ["Sky", "RenderChunk", "Actor", "ActorGlint", "EndSky", "Clouds", "SunMoon", "Weather", "ItemInHandTextured", "ItemInHandColor", "ItemInHandColorGlint", "Stars"]
+
+[info] 
+copyright = '''
+Copyright © 2026 %a, and "Newb X Enhanced" Contributors
+
+This is an enhanced version based on Newb X Legacy.
+Source code improvements focus on realistic lighting, shadows, water, waving, and fog.
+'''
+credits = '''
+Original Newb X Legacy by devendrn
+Enhanced for professional realistic aesthetics.
+'''
+
+# Subpacks
+[[subpack]]
+define = "REALISTIC_CLOUDS"
+materials = ["Clouds", "RenderChunk"]
+description = '''
+Realistic volumetric clouds
+'''
+
+[[subpack]]
+define = "ROUNDED_CLOUDS"
+materials = ["Clouds"]
+description = '''
+Rounded soft clouds
+'''
+
+[[subpack]]
+define = "BOX_CLOUDS"
+materials = ["Clouds", "RenderChunk"]
+description = '''
+Classic box clouds
+'''
+
+[[subpack]]
+define = "DEFAULT"
+materials = []
+description = '''
+Default enhanced realistic settings
+'''
